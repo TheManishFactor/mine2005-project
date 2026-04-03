@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gofresh | Smart Urban Farming | Fresh at Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Intro Animation */
+        .intro-overlay {
+            position: fixed;
+            inset: 0;
+            background: #ffffff;
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: fadeOut 0.8s ease-in-out 1.8s forwards;
+            pointer-events: none;
+        }
+        .intro-logo {
+            width: 250px;
+            animation: logoZoom 1.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        @keyframes logoZoom {
+            0% { transform: scale(0.5); opacity: 0; filter: drop-shadow(0 0 0px rgba(34, 197, 94, 0)); }
+            50% { opacity: 1; filter: drop-shadow(0 10px 25px rgba(34, 197, 94, 0.4)); }
+            100% { transform: scale(1.1); opacity: 1; filter: drop-shadow(0 15px 35px rgba(34, 197, 94, 0.6)); }
+        }
+        @keyframes fadeOut {
+            0% { opacity: 1; visibility: visible; }
+            100% { opacity: 0; visibility: hidden; }
+        }
+
+        /* Scroll Animations */
+        .fade-in-up { opacity: 0; transform: translateY(30px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+        .fade-in-up.is-visible { opacity: 1; transform: translateY(0); }
+        .delay-100 { transition-delay: 100ms; }
+        .delay-200 { transition-delay: 200ms; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans selection:bg-green-200">
+
+    <div class="intro-overlay">
+        <img src="logo.jpg.jpeg" alt="Gofresh Logo" class="intro-logo rounded-2xl">
+    </div>
+
+    <nav class="bg-white/90 backdrop-blur-xl shadow-sm border-b border-slate-100 sticky top-0 z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 md:h-24 items-center">
+                <a href="index.html" class="flex-shrink-0 flex items-center hover:scale-105 transition-transform duration-300 cursor-pointer">
+                    <img src="logo.jpg.jpeg" alt="Gofresh Smart Urban Farming Logo" class="h-16 md:h-20 drop-shadow-md rounded-xl">
+                </a>
+                <div class="hidden md:flex space-x-10">
+                    <a href="#problem" class="text-slate-600 hover:text-green-600 font-bold tracking-wide transition-colors">The Problem</a>
+                    <a href="#features" class="text-slate-600 hover:text-green-600 font-bold tracking-wide transition-colors">Features</a>
+                    <a href="how-it-works.html" class="text-slate-600 hover:text-green-600 font-bold tracking-wide transition-colors">How It Works</a>
+                    <a href="preorder.html" class="text-green-600 font-black hover:text-green-700 transition-colors">Pre-order</a>
+                </div>
+                <div>
+                    <a href="dashboard.html" class="bg-gradient-to-r from-slate-900 to-slate-800 text-white px-6 py-3 rounded-full font-bold shadow-lg shadow-slate-400/30 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 ring-2 ring-transparent hover:ring-slate-300">Dashboard</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative bg-gradient-to-br from-green-50 via-white to-emerald-100 py-32 overflow-hidden">
+        <div class="absolute top-0 left-10 w-96 h-96 bg-green-300 rounded-full mix-blend-multiply filter blur-[100px] opacity-40 animate-pulse"></div>
+        <div class="absolute top-0 right-10 w-96 h-96 bg-emerald-300 rounded-full mix-blend-multiply filter blur-[100px] opacity-40 animate-pulse delay-700"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center fade-in-up">
+            <h1 class="text-5xl md:text-8xl font-black text-slate-900 tracking-tight mb-6 leading-tight">
+                Grow Fresh, Organic Food.<br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-green-500 to-emerald-500 drop-shadow-sm">Zero Guesswork.</span>
+            </h1>
+            <p class="mt-6 text-xl md:text-2xl text-slate-600 max-w-3xl mx-auto mb-12 leading-relaxed">
+                The smart, AI-powered vertical farming system that manages water, light, and nutrients for you. Turn any apartment into a thriving garden.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-6">
+                <a href="preorder.html" class="w-full sm:w-auto bg-gradient-to-r from-green-500 to-emerald-600 text-white px-10 py-5 rounded-full text-xl font-black shadow-xl shadow-green-500/40 hover:shadow-2xl hover:shadow-green-500/50 hover:-translate-y-1 transition-all duration-300 ring-4 ring-transparent hover:ring-green-200">Pre-order Kit</a>
+                <a href="how-it-works.html" class="w-full sm:w-auto bg-white text-slate-800 border-2 border-slate-100 px-10 py-5 rounded-full text-xl font-bold hover:bg-slate-50 hover:border-slate-300 hover:-translate-y-1 transition-all duration-300 shadow-lg shadow-slate-200/50">Show Me Details</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="problem" class="py-32 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center fade-in-up">
+            <h2 class="text-5xl font-black text-slate-900 mb-8">Tired of "Silently Dying" Plants?</h2>
+            <p class="text-2xl text-slate-600 leading-relaxed font-light">
+                Urban living means small spaces and low light. Even with traditional farming kits, not knowing exactly how much water or nutrients to give leads to wasted effort, money, and dead plants. <span class="font-bold text-slate-900">It shouldn't be this hard to live sustainably.</span>
+            </p>
+        </div>
+    </section>
+
+    <section id="features" class="py-32 bg-slate-50 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20 fade-in-up">
+                <h2 class="text-5xl font-black text-slate-900">The Ultimate Guided Farming System</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="group bg-white p-10 rounded-3xl shadow-lg shadow-slate-200/50 border border-slate-100 hover:shadow-2xl hover:shadow-green-500/20 hover:-translate-y-3 transition-all duration-300 fade-in-up">
+                    <div class="text-6xl mb-8 transform group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 origin-bottom-left">💧</div>
+                    <h3 class="text-3xl font-bold mb-4 text-slate-900">Auto-Watering</h3>
+                    <p class="text-slate-600 text-lg leading-relaxed">Removes confusion and fear of plant damage. The system dispenses exactly what your plants need.</p>
+                </div>
+                <div class="group bg-white p-10 rounded-3xl shadow-lg shadow-slate-200/50 border border-slate-100 hover:shadow-2xl hover:shadow-emerald-500/20 hover:-translate-y-3 transition-all duration-300 fade-in-up delay-100">
+                    <div class="text-6xl mb-8 transform group-hover:scale-110 group-hover:-rotate-6 transition-all duration-300 origin-bottom-left">🤖</div>
+                    <h3 class="text-3xl font-bold mb-4 text-slate-900">AI Health Detection</h3>
+                    <p class="text-slate-600 text-lg leading-relaxed">Computer vision monitors leaf health and growth rates, ensuring plants stay healthy.</p>
+                </div>
+                <div class="group bg-white p-10 rounded-3xl shadow-lg shadow-slate-200/50 border border-slate-100 hover:shadow-2xl hover:shadow-yellow-500/20 hover:-translate-y-3 transition-all duration-300 fade-in-up delay-200">
+                    <div class="text-6xl mb-8 transform group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 origin-bottom-left">☀️</div>
+                    <h3 class="text-3xl font-bold mb-4 text-slate-900">Adaptive Lighting</h3>
+                    <p class="text-slate-600 text-lg leading-relaxed">Perfect for low-light apartments. The system adjusts LED spectrums based on the crop.</p>
+                </div>
+                <div class="group bg-white p-10 rounded-3xl shadow-lg shadow-slate-200/50 border border-slate-100 hover:shadow-2xl hover:shadow-blue-500/20 hover:-translate-y-3 transition-all duration-300 fade-in-up">
+                    <div class="text-6xl mb-8 transform group-hover:scale-110 group-hover:-rotate-6 transition-all duration-300 origin-bottom-left">📱</div>
+                    <h3 class="text-3xl font-bold mb-4 text-slate-900">App Guidance</h3>
+                    <p class="text-slate-600 text-lg leading-relaxed">Get alerts, track growth progress, and receive continuous support to build confidence.</p>
+                </div>
+                <div class="group bg-white p-10 rounded-3xl shadow-lg shadow-slate-200/50 border border-slate-100 hover:shadow-2xl hover:shadow-orange-500/20 hover:-translate-y-3 transition-all duration-300 fade-in-up delay-100">
+                    <div class="text-6xl mb-8 transform group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 origin-bottom-left">🥗</div>
+                    <h3 class="text-3xl font-bold mb-4 text-slate-900">Smart Suggestions</h3>
+                    <p class="text-slate-600 text-lg leading-relaxed">Our AI analyzes your environment and eating habits to suggest successful crops.</p>
+                </div>
+                <div class="group bg-white p-10 rounded-3xl shadow-lg shadow-slate-200/50 border border-slate-100 hover:shadow-2xl hover:shadow-purple-500/20 hover:-translate-y-3 transition-all duration-300 fade-in-up delay-200">
+                    <div class="text-6xl mb-8 transform group-hover:scale-110 group-hover:-rotate-6 transition-all duration-300 origin-bottom-left">📦</div>
+                    <h3 class="text-3xl font-bold mb-4 text-slate-900">Subscriptions</h3>
+                    <p class="text-slate-600 text-lg leading-relaxed">Never run out of supplies. Get curated seeds and specialized nutrient pods delivered.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-slate-400 py-16 text-center">
+        <div class="max-w-7xl mx-auto px-4">
+            <img src="logo.jpg.jpeg" alt="Gofresh Logo" class="h-16 mx-auto mb-6 rounded-lg shadow-lg shadow-black/50">
+            <p class="text-lg">&copy; 2026 Gofresh | Smart Urban Farming. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("is-visible");
+                    }
+                });
+            }, { threshold: 0.1 });
+            document.querySelectorAll(".fade-in-up").forEach((el) => observer.observe(el));
+        });
+    </script>
+</body>
+</html>

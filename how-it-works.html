@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Gofresh Works | Smart Urban Farming</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .intro-overlay {
+            position: fixed; inset: 0; background: #ffffff; z-index: 9999;
+            display: flex; align-items: center; justify-content: center;
+            animation: fadeOut 0.8s ease-in-out 1.2s forwards; pointer-events: none;
+        }
+        .intro-logo { width: 250px; animation: logoZoom 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+        @keyframes logoZoom {
+            0% { transform: scale(0.5); opacity: 0; filter: drop-shadow(0 0 0px rgba(34, 197, 94, 0)); }
+            50% { opacity: 1; filter: drop-shadow(0 10px 25px rgba(34, 197, 94, 0.4)); }
+            100% { transform: scale(1.1); opacity: 1; filter: drop-shadow(0 15px 35px rgba(34, 197, 94, 0.6)); }
+        }
+        @keyframes fadeOut { 0% { opacity: 1; visibility: visible; } 100% { opacity: 0; visibility: hidden; } }
+        
+        .fade-in-up { opacity: 0; transform: translateY(30px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+        .fade-in-up.is-visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+    <div class="intro-overlay">
+        <img src="logo.jpg.jpeg" alt="Gofresh Logo" class="intro-logo rounded-2xl">
+    </div>
+
+    <nav class="bg-white/90 backdrop-blur-xl shadow-sm border-b border-slate-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 md:h-24 items-center">
+                <a href="index.html" class="flex items-center text-slate-500 hover:text-green-600 transition-colors font-bold group">
+                    <span class="transform group-hover:-translate-x-2 transition-transform mr-3 text-xl">←</span> Back
+                </a>
+                <div class="flex-shrink-0 flex items-center">
+                    <img src="logo.jpg.jpeg" alt="Gofresh Logo" class="h-16 md:h-20 drop-shadow-md rounded-xl">
+                </div>
+                <div class="w-20"></div> 
+            </div>
+        </div>
+    </nav>
+
+    <section class="bg-gradient-to-br from-slate-900 to-slate-800 py-32 text-white text-center relative overflow-hidden shadow-2xl">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-10"></div>
+        <div class="max-w-4xl mx-auto px-4 relative z-10 fade-in-up">
+            <h1 class="text-5xl md:text-7xl font-black mb-8 tracking-tight">How Gofresh Works</h1>
+            <p class="text-2xl text-slate-300 font-light">See how our AI-driven hardware takes the guesswork out of indoor farming.</p>
+        </div>
+    </section>
+
+    <section class="py-32 relative">
+        <div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-2 bg-gradient-to-b from-green-100 via-slate-200 to-white transform -translate-x-1/2 z-0 rounded-full"></div>
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col md:flex-row items-center mb-32 gap-16 fade-in-up">
+                <div class="w-full md:w-1/2 flex justify-center md:justify-end">
+                    <div class="bg-white w-64 h-64 rounded-full flex items-center justify-center text-7xl shadow-2xl shadow-green-500/30 border-8 border-green-50 hover:scale-110 transition-transform duration-500 z-10">
+                        🌱
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 md:pl-12">
+                    <span class="inline-block px-4 py-2 bg-green-100 text-green-700 font-black rounded-full text-sm mb-6 tracking-widest uppercase">Step 1</span>
+                    <h2 class="text-4xl font-black text-slate-900 mb-6">Insert the Seed Pods</h2>
+                    <p class="text-slate-600 text-xl leading-relaxed">
+                        Forget messy soil. Simply drop our pre-seeded, nutrient-rich pods into the system. The RFID tag on each pod tells the system exactly what you are growing.
+                    </p>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row-reverse items-center mb-32 gap-16 fade-in-up">
+                <div class="w-full md:w-1/2 flex justify-center md:justify-start">
+                    <div class="bg-white w-64 h-64 rounded-full flex items-center justify-center text-7xl shadow-2xl shadow-blue-500/30 border-8 border-blue-50 hover:scale-110 transition-transform duration-500 z-10">
+                        🚰
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 text-left md:text-right md:pr-12">
+                    <span class="inline-block px-4 py-2 bg-blue-100 text-blue-700 font-black rounded-full text-sm mb-6 tracking-widest uppercase">Step 2</span>
+                    <h2 class="text-4xl font-black text-slate-900 mb-6">Fill the Water Reservoir</h2>
+                    <p class="text-slate-600 text-xl leading-relaxed">
+                        Add water to the base tank once every few weeks. Our closed-loop hydroponic system uses 95% less water than traditional farming.
+                    </p>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row items-center mb-24 gap-16 fade-in-up">
+                <div class="w-full md:w-1/2 flex justify-center md:justify-end">
+                    <div class="bg-white w-64 h-64 rounded-full flex items-center justify-center text-7xl shadow-2xl shadow-purple-500/30 border-8 border-purple-50 hover:scale-110 transition-transform duration-500 z-10">
+                        🧠
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 md:pl-12">
+                    <span class="inline-block px-4 py-2 bg-purple-100 text-purple-700 font-black rounded-full text-sm mb-6 tracking-widest uppercase">Step 3</span>
+                    <h2 class="text-4xl font-black text-slate-900 mb-6">The AI Takes Over</h2>
+                    <p class="text-slate-600 text-xl leading-relaxed">
+                        The built-in camera and sensors monitor leaf color, humidity, and room temperature. The AI dynamically adjusts the LED grow lights and nutrient delivery.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-gradient-to-br from-green-500 to-emerald-700 py-24 text-center text-white shadow-inner">
+        <h2 class="text-5xl font-black mb-10">Ready to grow your own food?</h2>
+        <a href="preorder.html" class="bg-white text-green-700 px-12 py-5 rounded-full text-2xl font-black shadow-2xl shadow-green-900/50 hover:bg-slate-50 hover:scale-105 transition-all duration-300 inline-block ring-4 ring-transparent hover:ring-green-300">
+            Secure Your Kit
+        </a>
+    </section>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) entry.target.classList.add("is-visible");
+                });
+            }, { threshold: 0.2 });
+            document.querySelectorAll(".fade-in-up").forEach((el) => observer.observe(el));
+        });
+    </script>
+</body>
+</html>
